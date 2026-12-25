@@ -4,7 +4,7 @@ import { useTheme } from "@/app/theme-provider";
 import { motion } from "framer-motion";
 import { ExternalLink, Github, Star, ArrowUpRight } from "lucide-react";
 
-const projects = [
+const projects: any[] = [
   {
     title: "Aether UI Kit",
     description:
