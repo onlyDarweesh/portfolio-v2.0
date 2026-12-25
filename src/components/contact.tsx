@@ -195,10 +195,13 @@ export function ContactSection() {
             className="space-y-4"
             onSubmit={(e) => {
               e.preventDefault();
-              // Hook up to your form handler / email service
+              // Open WhatsApp with the visitor's name, email and message prefilled
               const form = e.currentTarget;
               const formData = new FormData(form);
-              console.log("Message:", Object.fromEntries(formData));
+              const text = encodeURIComponent(`Name: ${formData.get("name")}
+Email: ${formData.get("email")}
+
+${formData.get("message")}`); window.open(`https://wa.me/923088688833?text=${text}`, "_blank", "noopener,noreferrer");
               form.reset();
             }}
           >
